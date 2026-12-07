@@ -75,7 +75,7 @@ function Dashboard() {
             <div className="quick-actions">
                 <h2>Acoes Rapidas</h2>
                 <div className="actions-grid">
-                    <Link to="/agendamentos/novo" className="action-btn">
+                    <Link to="/agendamentos" className="action-btn">
                         Novo Agendamento
                     </Link>
                     <Link to="/salas" className="action-btn secondary">

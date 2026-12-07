@@ -29,7 +29,7 @@ function Agendamentos() {
                 api.get('/salas')
             ]);
             setAgendamentos(agendamentosRes.data);
-            setSalas(salasRes.data);
+            setSalas(salasRes.data.data || salasRes.data);
         } catch (error) {
             console.error('Erro ao carregar dados:', error);
         } finally {
